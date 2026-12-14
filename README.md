@@ -2,8 +2,8 @@
 
 # Bruno Ambrosio
 
-🎓 Data Science and Artificial Intelligence — Ibmec DF  
-📊 Focused on Data Analysis, Machine Learning and Business Intelligence  
+🎓 Artificial Intelligence 
+📊 Focused on AI Engineering, Data Science, Machine Learning and Process Optimization.  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruno%20Ambrosio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brunobianco/)
 
