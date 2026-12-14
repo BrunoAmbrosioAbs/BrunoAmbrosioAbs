@@ -3,7 +3,7 @@
 # Bruno Ambrosio
 
 🎓 Artificial Intelligence 
-📊 Focused on AI Engineering, Data Science, Machine Learning and Process Optimization.  
+📊 Focused on AI Engineering, Data Science, Machine Learning and Process Optimization
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruno%20Ambrosio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brunobianco/)
 
